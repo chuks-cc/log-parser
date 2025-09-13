@@ -1,0 +1,5 @@
+INFO: Service started
+WARNING: Low disk space
+ERROR: Failed to connect
+INFO: Service restarted
+ERROR: Disk read failure
